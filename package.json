@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "ava": "^7.0.0",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "undici": "^8.1.0"
   },
   "engines": {
